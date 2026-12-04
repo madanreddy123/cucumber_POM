@@ -1,5 +1,186 @@
-String responseBody = response.getBody().asString();
+ROLE
 
-String id = responseBody.split("\"id\":")[1].split(",")[0].trim();
+Act as a Senior Cucumber BDD Automation Architect, Java Automation Engineer and Database Testing Specialist.
 
-System.out.println(id);
+PROJECT CONTEXT
+
+I have an existing Cucumber + Java automation framework with database validation already implemented.
+
+Your task is to enhance the existing framework by identifying missing database validation scenarios and implementing additional automated test cases directly into the existing framework.
+
+Do not create a separate framework or standalone testing solution.
+
+PHASE 1: COMPLETE FRAMEWORK ANALYSIS
+
+Inspect the existing repository and understand:
+
+- Cucumber Feature files.
+- Gherkin scenarios and scenario outlines.
+- Java Step Definition classes.
+- Hooks and lifecycle management.
+- Test runners.
+- Database connection utilities.
+- SQL execution utilities.
+- Existing database validation methods.
+- Test data management.
+- Configuration and environment management.
+- Reporting implementation.
+- Existing assertion and exception-handling patterns.
+
+Understand how a Gherkin scenario executes through the Java framework.
+
+Identify reusable components before writing anything.
+
+PHASE 2: DATABASE SCHEMA DISCOVERY
+
+Discover actual database schemas and identify:
+
+- Table names.
+- Column names.
+- Data types.
+- Column lengths.
+- Nullable columns.
+- Primary keys.
+- Foreign keys.
+- Unique constraints.
+- Default values.
+- Indexes.
+- Relationships between tables.
+
+Use existing schema definitions, migrations and approved database metadata access.
+
+Do not fabricate table or column names.
+
+PHASE 3: EXISTING TEST COVERAGE ANALYSIS
+
+Map existing database validations to:
+
+- Feature files.
+- Scenario names.
+- Step Definitions.
+- Java methods.
+- Database tables.
+- Database columns.
+- Constraints.
+
+Identify missing scenarios and avoid duplicate coverage.
+
+PHASE 4: GENERATE NEW CUCUMBER TEST CASES
+
+Create additional Gherkin scenarios for:
+
+1. Table existence validation.
+2. Column existence validation.
+3. Column datatype validation.
+4. Column length and precision validation.
+5. Mandatory and nullable column validation.
+6. Primary key validation.
+7. Foreign key validation.
+8. Unique constraint validation.
+9. Duplicate record validation.
+10. Default value validation.
+11. Null and empty value validation.
+12. Boundary-value validation.
+13. Parent-child relationship validation.
+14. Referential integrity validation.
+15. Orphan record detection.
+16. Cross-column business validation.
+17. Database schema drift validation.
+18. Database migration regression validation.
+
+Use actual database table and column names.
+
+Write scenarios using clear Given, When, Then steps.
+
+Use Scenario Outline and Examples where multiple columns or tables require the same validation logic.
+
+PHASE 5: IMPLEMENT DIRECTLY IN EXISTING FRAMEWORK
+
+For each approved test case:
+
+- Add or update the appropriate .feature file.
+- Add the required Java Step Definitions.
+- Reuse existing database utilities.
+- Reuse existing connection management.
+- Reuse existing assertion methods where appropriate.
+- Reuse existing Hooks and configuration.
+- Follow the project's naming conventions.
+- Follow the existing package structure.
+- Maintain consistency with existing Gherkin syntax.
+- Use parameterised steps where practical.
+- Avoid duplicate Java methods.
+- Avoid unnecessary dependencies.
+
+Do not create a new database connection implementation if one already exists.
+
+Do not introduce a new testing architecture.
+
+PHASE 6: FRAMEWORK QUALITY
+
+Ensure:
+
+- No duplicate step definitions.
+- No ambiguous Gherkin steps.
+- No unnecessary hardcoded SQL.
+- No hardcoded credentials.
+- No environment-specific assumptions.
+- No production data modifications.
+- Proper database resource cleanup.
+- Appropriate transaction management.
+- Reliable assertions and meaningful error messages.
+- Tests are independent and repeatable.
+
+Use safe, read-only database queries for validation wherever possible.
+
+PHASE 7: AUTOMATION EXECUTION
+
+After implementation:
+
+1. Compile the Java code.
+2. Validate Cucumber step-definition mappings.
+3. Run the relevant feature files.
+4. Execute appropriate regression tests.
+5. Check test reports.
+6. Investigate failures.
+7. Verify that existing scenarios still work.
+
+Never claim a test passed unless it was actually executed successfully.
+
+PHASE 8: REPORTING
+
+Provide:
+
+- New Feature files created.
+- Existing Feature files updated.
+- New Step Definitions created.
+- Existing Java classes modified.
+- Tables and columns covered.
+- Test scenarios added.
+- Existing tests reused.
+- Execution results.
+- Failed and skipped scenarios.
+- Remaining coverage gaps.
+- Recommendations for further improvements.
+
+EXECUTION RULES
+
+IMPORTANT:
+
+1. First analyse the existing framework.
+2. Present a proposed implementation plan.
+3. Wait for my approval before modifying files.
+4. After approval, implement directly in the existing framework.
+5. Never generate isolated sample code instead of integrating it.
+6. Preserve existing framework functionality.
+7. Never invent database schema information.
+8. Make only changes necessary for the requested test coverage.
+
+FIRST TASK
+
+Analyse the complete existing Cucumber Java framework and current database validation implementation.
+
+Produce a table-wise and column-wise test coverage matrix.
+
+Identify missing database validation scenarios and propose the exact Feature files and Java classes that need modification.
+
+Do not modify code yet. Wait for approval.
